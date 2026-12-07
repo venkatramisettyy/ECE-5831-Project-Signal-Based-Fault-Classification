@@ -1,0 +1,19 @@
+protocol,fold,model,accuracy,macro_F1,train_time_s
+A. Random window split,A. Random window split,MLP (NumPy),1.0,1.0,6.554149150848389
+A. Random window split,A. Random window split,1D-CNN (Keras),0.99026518966096,0.9902491580122317,196.00288796424866
+A. Random window split,A. Random window split,RandomForest (features),0.9983215844243034,0.998320737170157,1.0891048908233643
+B. Recording-level split,B. Recording-level split,MLP (NumPy),0.9996645420999665,0.9996639784092579,8.943336009979248
+B. Recording-level split,B. Recording-level split,1D-CNN (Keras),0.9879235155987923,0.9879000780640125,123.17611122131348
+B. Recording-level split,B. Recording-level split,RandomForest (features),0.996309963099631,0.9963036873783983,1.027674913406372
+C. Leave-one-condition-out,C. Leave out N09_M07_F10,MLP (NumPy),0.8110215053763441,0.8087725723609175,4.8897318840026855
+C. Leave-one-condition-out,C. Leave out N09_M07_F10,1D-CNN (Keras),0.5225806451612903,0.42240922955874965,279.7429618835449
+C. Leave-one-condition-out,C. Leave out N09_M07_F10,RandomForest (features),0.5405913978494624,0.5108167417528007,0.7286810874938965
+C. Leave-one-condition-out,C. Leave out N15_M01_F10,MLP (NumPy),1.0,1.0,6.192353010177612
+C. Leave-one-condition-out,C. Leave out N15_M01_F10,1D-CNN (Keras),0.9838753023380812,0.9838677165763926,118.39419388771057
+C. Leave-one-condition-out,C. Leave out N15_M01_F10,RandomForest (features),0.9994625100779361,0.9994625815063053,1.1332621574401855
+C. Leave-one-condition-out,C. Leave out N15_M07_F04,MLP (NumPy),1.0,1.0,6.159503936767578
+C. Leave-one-condition-out,C. Leave out N15_M07_F04,1D-CNN (Keras),0.947170823277018,0.9468269373543569,177.40348887443542
+C. Leave-one-condition-out,C. Leave out N15_M07_F04,RandomForest (features),0.9863234111021721,0.9863355444205458,1.0058531761169434
+C. Leave-one-condition-out,C. Leave out N15_M07_F10,MLP (NumPy),1.0,1.0,15.022249937057495
+C. Leave-one-condition-out,C. Leave out N15_M07_F10,1D-CNN (Keras),0.9962406015037594,0.9962347225940104,135.53238582611084
+C. Leave-one-condition-out,C. Leave out N15_M07_F10,RandomForest (features),0.9997314715359829,0.9997311827519916,1.0086100101470947
