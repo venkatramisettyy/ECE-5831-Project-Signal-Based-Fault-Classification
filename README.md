@@ -58,7 +58,7 @@ The repository compares two distinct neural network paradigms:
 
 ```text
 Project_Bearing_Fault_Classification/
-├── bearing_fault_classification.ipynb   # Main end-to-end Jupyter Notebook pipeline
+├── final-project.ipynb                  # Main end-to-end Jupyter Notebook pipeline
 ├── README.md                            # Project documentation and setup guide
 ├── .gitignore                           # Excludes large raw .mat and .rar dataset files
 └── raw_data/                            # Local directory for Paderborn .mat files (ignored by Git)
@@ -76,4 +76,12 @@ Project_Bearing_Fault_Classification/
    conda activate ece-5831-2026
    ```
 2. **Prepare Dataset:** Download the `.rar` archives (`K001.rar`, `KA01.rar`, `KI01.rar`) from the Paderborn University Bearing DataCenter and extract them into `raw_data/`.
-3. **Execute Notebook:** Open `bearing_fault_classification.ipynb` in VS Code, select the `ece-5831-2026` kernel, and click **Run All**.
+3. **Execute Notebook:** Open `final-project.ipynb` in VS Code, select the `ece-5831-2026` kernel, and click **Run All**.
+
+## Project Deliverables & Links
+
+* **Main Notebook:** `final-project.ipynb` (contains the executed workflow, training/evaluation results, and plots)
+* **Google Drive Root Folder (`ece5831-2026-final-project`):** https://drive.google.com/drive/folders/1NjJuhjzR59HMMOZ1TZjFDWRRB9I5bNzn
+* **Dataset (`dataset/`):** https://drive.google.com/drive/folders/1aYny0MuB8OU7IPL6B4-JI3CfSTxXuMIJ?usp=drive_link
+* **Presentation Slides (`presentation/`):** https://drive.google.com/drive/folders/1MKtlFwPmNo1Mn-vB3F4ToyvlhB7TFVkw?usp=drive_link
+* **Final Report (`report/`):** https://drive.google.com/drive/folders/1s90ktvQe5cS5mjYc2G4olswpyRVDE74K?usp=drive_link
